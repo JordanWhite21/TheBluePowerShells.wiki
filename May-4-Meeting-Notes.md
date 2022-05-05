@@ -20,3 +20,7 @@ Amenities/Data Prep:
 * Each pull 100 hotels
 - Data going to live in Postgres
 - Decision tree!
+
+For next meeting: 
+- Create code for API
+- What did we get?
