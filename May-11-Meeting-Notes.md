@@ -8,7 +8,7 @@ Columns To Remove from courses_df
 Multiple tables in postgres based on skill level
 * level_one_top_shelf_drivers
 * level_three_top_shelf_drivers
-* level_sis_top_shelf_drive
+* level_six_top_shelf_drive
 
 Characters+() = different versions of a character
 * example: Mario (Happi) is different than Mario
