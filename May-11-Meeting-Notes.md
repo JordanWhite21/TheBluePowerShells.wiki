@@ -1,4 +1,5 @@
 **Data Cleaning**
+
 Columns To Remove from courses_df
 * Debut Tour
 * Debut Game
@@ -23,3 +24,7 @@ Characters+() = different versions of a character
 
 **General Game Questions**
 1. Can drivers of different levels compete with each other?
+
+To-Do's
+Draw up visual for final project
+
