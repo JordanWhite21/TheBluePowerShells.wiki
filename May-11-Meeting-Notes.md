@@ -15,11 +15,11 @@ Columns to Remove from drivers_df
 * is_daily_select
 
 **Data Tables to Create**
-
 * level_one_top_shelf_drivers
 * level_three_top_shelf_drivers (Needs data cleaning - lots of null values)
 * level_six_top_shelf_drivers
-
+* level_one_favorite_courses
+* level_three_favorite_courses
 
 **Variables**
 * AllCourses
@@ -36,5 +36,6 @@ Characters+() = different versions of a character
 * example: Mario (Happi) is different than Mario
 
 **To-Do's**
+
 Draw up visual for final project
 
