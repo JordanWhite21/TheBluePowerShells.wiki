@@ -1,17 +1,24 @@
 **Data Cleaning**
 
 Columns To Remove from courses_df
-* Debut Tour
-* Debut Game
-* Debut Sytem
+* debut_tour
+* debut_game
+* debut_system
 * is_ranked_week_1
 * is_ranked_week_2
-* Need to convert empty list within column to null (they currently don't register as null values)
 
-Multiple tables in postgres based on skill level
+Columns to Remove from drivers_df
+* debut_tour
+* date_added
+* is_daily_select
+
+**Data Tables to Create**
+
 * level_one_top_shelf_drivers
 * level_three_top_shelf_drivers (Needs data cleaning - lots of null values)
-* level_six_top_shelf_drive 
+* level_six_top_shelf_drivers
+
+Need to convert empty list within column to null (they currently don't register as null values)
 
 Characters+() = different versions of a character
 * example: Mario (Happi) is different than Mario
