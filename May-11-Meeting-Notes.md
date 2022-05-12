@@ -20,6 +20,8 @@ Columns to Remove from drivers_df
 * level_six_top_shelf_drivers
 * level_one_favorite_courses
 * level_three_favorite_courses
+* Drivers
+* Courses
 
 **Variables**
 * AllCourses
