@@ -39,5 +39,10 @@ Characters+() = different versions of a character
 
 **To-Do's**
 
+Complete database
 Draw up visual for final project
+Create machine learning model
 
+* Clean courses_df - Kelly
+* Clean drivers_df - Jon
+* Create database - Erika & Jordan
