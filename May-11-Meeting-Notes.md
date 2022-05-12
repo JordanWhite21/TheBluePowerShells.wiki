@@ -1,5 +1,7 @@
 **Data Cleaning**
 
+Need to convert empty list within column to null (they currently don't register as null values)
+
 Columns To Remove from courses_df
 * debut_tour
 * debut_game
@@ -18,10 +20,6 @@ Columns to Remove from drivers_df
 * level_three_top_shelf_drivers (Needs data cleaning - lots of null values)
 * level_six_top_shelf_drivers
 
-Need to convert empty list within column to null (they currently don't register as null values)
-
-Characters+() = different versions of a character
-* example: Mario (Happi) is different than Mario
 
 **Variables**
 * AllCourses
@@ -32,6 +30,11 @@ Characters+() = different versions of a character
 **General Game Questions**
 1. Can drivers of different levels compete with each other?
 
-To-Do's
+**Random Notes** 
+
+Characters+() = different versions of a character
+* example: Mario (Happi) is different than Mario
+
+**To-Do's**
 Draw up visual for final project
 
