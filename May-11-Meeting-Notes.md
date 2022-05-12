@@ -2,12 +2,12 @@
 
 * Need to convert empty list within column to null (they currently don't register as null values)
 
-* Columns To Remove from courses_df
-** debut_tour
-** debut_game
-** debut_system
-** is_ranked_week_1
-** is_ranked_week_2
+Columns To Remove from courses_df
+* debut_tour
+* debut_game
+* debut_system
+* is_ranked_week_1
+* is_ranked_week_2
 
 Columns to Remove from drivers_df
 * debut_tour
