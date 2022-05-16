@@ -6,13 +6,15 @@ Columns To Remove from drivers_df
 * debut_tour
 * debut_game
 * debut_system
-* is_ranked_week_1
-* is_ranked_week_2
+* is_daily_select
 
 Columns to Remove from courses_df
 * debut_tour
+* debut_game
+* debut_system
 * date_added
-* is_daily_select
+* is_ranked_week_1
+* is_ranked_week_2
 
 **Data Tables to Create**
 * level_one_top_shelf_drivers
