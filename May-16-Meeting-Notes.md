@@ -13,6 +13,12 @@ Which drivers are going to win the most on which course? If we came out with a n
 * Encode non-numerical course_df data in jupyter notebook
 * Create machine learning model
 
+**To Start on Wednesday**
+* Jon - create sequel schema queries (out for class) 
+* Jordan - start machine learning models (out for class)
+* Erica - start machine learning models
+* Kelly - finalize level one, three, and six driver data tables
+
 **DONE**
 * Driver data cleaning - complete
 * Course data cleaning - complete
