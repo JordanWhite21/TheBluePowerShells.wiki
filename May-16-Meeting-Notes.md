@@ -2,11 +2,11 @@ Which drivers are going to win the most on which course? If we came out with a n
 
 **To-Do**
 * Load Driver data into postgres
-* Clean level_one_driver_data
+* Clean level_one_driver_data - only need course ID (index) and Driver ID
 * Load level_one_driver_data into postgres
-* Clean level_three_driver_data
+* Clean level_three_driver_data - only need course ID (index) and Driver ID
 * Load level_three_driver_data into postgres
-* Clean level_six_driver_data
+* Clean level_six_driver_data - only need course ID (index) and Driver ID
 * Load level_six_driver_data into postgres
 * Combine courses_df with level_one_driver_data, level_three_driver_data, level_six_driver_data
 * Pull combine courses_df from postgres
