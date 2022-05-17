@@ -18,6 +18,8 @@ Which drivers are going to win the most on which course? If we came out with a n
 * Jordan - start machine learning models (out for class)
 * Erica - start machine learning models
 * Kelly - finalize level one, three, and six driver data tables
+* Change git repo name
+* Change Slack Channel name
 
 **Next Week** 
 * Finalize data and coding work by EOD Monday (5/23) to leave a full week for visualization work
