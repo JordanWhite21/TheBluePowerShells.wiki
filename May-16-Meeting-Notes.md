@@ -15,8 +15,8 @@ Which drivers are going to win the most on which course? If we came out with a n
 
 **To Start on Wednesday**
 * Jon - create sequel schema queries (out for class) 
-* Jordan - start machine learning models (out for class)
-* Erica - start machine learning models
+* Jordan - start visualization framework
+* Erica - start machine learning models (out for class)
 * Kelly - finalize level one, three, and six driver data tables
 * Change git repo name
 * Change Slack Channel name
